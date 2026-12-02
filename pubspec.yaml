@@ -7,7 +7,7 @@ environment:
   sdk: ^3.13.4
 
 dependencies:
-  bloc: ^9.2.1
+  bloc: ^9.2.2
   component_repository:
     path: packages/component_repository
   editor_preferences_repository:
