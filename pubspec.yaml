@@ -19,7 +19,7 @@ dependencies:
   flex_color_picker: ^3.8.0
   flutter:
     sdk: flutter
-  flutter_bloc: ^9.1.1
+  flutter_bloc: ^9.1.2
   key_value_storage_client:
     path: packages/key_value_storage_client
   project_repository:
